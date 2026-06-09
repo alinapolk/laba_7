@@ -1,0 +1,5 @@
+if(EXISTS "/Users/vladik/Desktop/Lab7_UnitTests/build/tasks_gtest/gtests/run_gtests[1]_tests.cmake")
+  include("/Users/vladik/Desktop/Lab7_UnitTests/build/tasks_gtest/gtests/run_gtests[1]_tests.cmake")
+else()
+  add_test(run_gtests_NOT_BUILT run_gtests_NOT_BUILT)
+endif()

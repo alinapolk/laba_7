@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20260609-2102-Experimental"
+	Name="(empty)"
+	Generator="ctest-4.2.3"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="macOS"
+	Hostname="MacBook-Air-Vladislav-3.local"
+	OSRelease="26.5.1"
+	OSVersion="25F80"
+	OSPlatform="arm64"
+	Is64Bits="1"
+	VendorString="Apple"
+	VendorID="Apple"
+	FamilyID="0"
+	ModelID="0"
+	ModelName="Apple M4"
+	ProcessorCacheSize="131072"
+	NumberOfLogicalCPU="10"
+	NumberOfPhysicalCPU="10"
+	TotalVirtualMemory="0"
+	TotalPhysicalMemory="16384"
+	LogicalProcessorsPerPhysical="10"
+	ProcessorClockFrequency="0"
+	>
+	<Testing>
+		<StartDateTime>Jun 10 04:51 +07</StartDateTime>
+		<StartTestTime>1781041919</StartTestTime>
+		<TestList>
+			<Test>./tasks_gtest/gtests/Task3_Equation.BasicTests</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>Task3_Equation.BasicTests</Name>
+			<Path>./tasks_gtest/gtests</Path>
+			<FullName>./tasks_gtest/gtests/Task3_Equation.BasicTests</FullName>
+			<FullCommandLine>/Users/vladik/Desktop/Lab7_UnitTests/build/tasks_gtest/gtests/run_gtests "--gtest_filter=Task3_Equation.BasicTests" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0206717</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/Users/vladik/Desktop/Lab7_UnitTests/build/tasks_gtest/gtests/run_gtests "--gtest_filter=Task3_Equation.BasicTests" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNkE1rwzAMhu/+FTo2h8QbOwwGPWy09LDRjbQ9hRCcRA0mjp1ZSvf3l49SmsFKdZLkx3pfKe6s1baCRmm7CODoXQPyQOhJnowqdS1XSDW7Vn6o/Dk7WM17JCaZd9qUMiuxJVk5Vxnkvh+SL65KOZZDlg0CUVGIrWN8gc2IwDAKjtoweljCXlH9lK2/O8Xa2ehNkS5GMZEsL5FCfLb8CDx+Hyyfc+o0YySS8BIpbIzLlZne0Z60d7ZB27PIYdf+ga9nzu2IBOLDFsZIb1mdEPh8v4XB4gEaCu4Vn3Bgx8oE4r79GJUPS/dj59f772rglY3mOv0qX6+73Xo1bDyxkfgFrXC1yA==</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Jun 10 04:51 +07</EndDateTime>
+		<EndTestTime>1781041919</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

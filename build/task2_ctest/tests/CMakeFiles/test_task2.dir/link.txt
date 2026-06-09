@@ -1,0 +1,1 @@
+/opt/homebrew/bin/aarch64-apple-darwin25-g++-15 -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_task2.dir/test_task2.cpp.o CMakeFiles/test_task2.dir/__/src/task2.cpp.o -o test_task2

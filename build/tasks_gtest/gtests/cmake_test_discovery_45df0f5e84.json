@@ -1,0 +1,72 @@
+{
+  "tests": 6,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Task3_Equation",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicTests",
+          "file": "\/Users\/vladik\/Desktop\/Lab7_UnitTests\/tasks_gtest\/gtests\/tests.cpp",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "name": "Task4_TimeDiff",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicTests",
+          "file": "\/Users\/vladik\/Desktop\/Lab7_UnitTests\/tasks_gtest\/gtests\/tests.cpp",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "name": "Task5_GridReach",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicTests",
+          "file": "\/Users\/vladik\/Desktop\/Lab7_UnitTests\/tasks_gtest\/gtests\/tests.cpp",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "name": "Task6_Calculator",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicTests",
+          "file": "\/Users\/vladik\/Desktop\/Lab7_UnitTests\/tasks_gtest\/gtests\/tests.cpp",
+          "line": 26
+        }
+      ]
+    },
+    {
+      "name": "Task7_BinaryOnes",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicTests",
+          "file": "\/Users\/vladik\/Desktop\/Lab7_UnitTests\/tasks_gtest\/gtests\/tests.cpp",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "name": "Task8_ConvexHull",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "BasicTests",
+          "file": "\/Users\/vladik\/Desktop\/Lab7_UnitTests\/tasks_gtest\/gtests\/tests.cpp",
+          "line": 36
+        }
+      ]
+    }
+  ]
+}

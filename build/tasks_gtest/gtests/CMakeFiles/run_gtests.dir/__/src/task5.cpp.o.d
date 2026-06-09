@@ -1,0 +1,25 @@
+tasks_gtest/gtests/CMakeFiles/run_gtests.dir/__/src/task5.cpp.o: \
+ /Users/vladik/Desktop/Lab7_UnitTests/tasks_gtest/src/task5.cpp \
+ /Users/vladik/Desktop/Lab7_UnitTests/tasks_gtest/gtests/../include/task5.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/numeric \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/aarch64-apple-darwin25/bits/c++config.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/aarch64-apple-darwin25/bits/os_defines.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/aarch64-apple-darwin25/bits/cpu_defines.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/pstl/pstl_config.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bits/stl_iterator_base_types.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/type_traits \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bits/version.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bits/stl_numeric.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bits/concept_check.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/debug/debug.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/debug/assertions.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bits/move.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bit \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/concepts \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/ext/numeric_traits.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bits/cpp_type_traits.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/ext/type_traits.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/bits/stl_function.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/backward/binders.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/pstl/glue_numeric_defs.h \
+ /opt/homebrew/Cellar/gcc/15.2.0_1/include/c++/15/pstl/execution_defs.h

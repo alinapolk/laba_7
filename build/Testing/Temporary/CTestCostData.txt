@@ -1,0 +1,8 @@
+test_task2 8 0.00170271
+Task3_Equation.BasicTests 10 0.00395826
+Task4_TimeDiff.BasicTests 9 0.00165338
+Task5_GridReach.BasicTests 3 0.00476108
+Task6_Calculator.BasicTests 9 0.00144196
+Task7_BinaryOnes.BasicTests 9 0.00147193
+Task8_ConvexHull.BasicTests 9 0.00145929
+---

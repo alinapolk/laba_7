@@ -1,0 +1,15 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/task1_assert/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/task2_ctest/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/task2_ctest/tests/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/tasks_gtest/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/tasks_gtest/gtests/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/vladik/Desktop/Lab7_UnitTests/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
